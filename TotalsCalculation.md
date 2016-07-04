@@ -13,4 +13,5 @@ In HHVM you can use EnableZendSorting to fall back to PHP5 style sort ordering (
 It would require a fix in Magento core to solve this problem for good.
 
 
+
 So, I'll just sum it up: XML fix implemented in Inchoo_PHP7 is good for PHP 7 and Magento Core, but, if there are 3rd party extensions adding stuff to calculation, test extensively - it may still work all right, or it may not.
