@@ -7,7 +7,11 @@ Any support is the good will of community. That said, feel free to be an active 
 ## Contents:
 
 [[PHP 7 & mod_php|ModPhp]]
+
 [[&new in /lib|NewInLib]]
+
 [[Memcache|Memcache]]
+
 [[Totals calculation|TotalsCalculation]]
+
 [[Packager downloader compatibility|PackagerDownloader]]
