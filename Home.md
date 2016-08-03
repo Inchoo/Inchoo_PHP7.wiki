@@ -15,3 +15,5 @@ Any support is the good will of community. That said, feel free to be an active 
 [[Totals calculation|TotalsCalculation]]
 
 [[Packager downloader compatibility|PackagerDownloader]]
+
+[[Ensuring the extension is properly installed|ProperInstallation]
