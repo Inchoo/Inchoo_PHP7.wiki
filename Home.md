@@ -16,4 +16,4 @@ Any support is the good will of community. That said, feel free to be an active 
 
 [[Packager downloader compatibility|PackagerDownloader]]
 
-[[Ensuring the extension is properly installed|ProperInstallation]
+[[Ensuring the extension is properly installed|ProperInstallation]]
