@@ -1,3 +1,9 @@
+Update: we implemented Topological sort for proper ordering when doing totals calculation, so, with new versions of this extension, totals calculation should _just work_, even with 3rd party extensions.
+
+Everything below is just of historical significance now :-)
+
+***
+
 Daniel Sloof, the original author of XML fix for totals calculation in this extension, put it succintly:
 
 ...it's the fact that PHP (as a language, not the respective implementations) don't impose strict sorting orders.
