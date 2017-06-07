@@ -6,7 +6,9 @@ If using modman ensure symlinks are enabled.
 
 Ensure that the webuser has rights to read all files (also the ones in the modman modules dir if you have one). *THIS WAS THE PROBLEM FOR ME* 
 
-Use `n98-magerun.phar dev:module:list` to verify that `Inchoo_PHP7` is on the list. If it is not try to add it: `n98-magerun.phar dev:module:enable Inchoo_PHP7`.
+Use `n98-magerun.phar dev:module:list` to verify that `Inchoo_PHP7` is on the list. If it is not try to clean/flush cache first:
+`n98-magerun.phar cache:clean && n98-magerun.phar cache:flush`
+And if that doesn't work, try to add it: `n98-magerun.phar dev:module:enable Inchoo_PHP7`.
 
 Use `n98-magerun.phar dev:module:rewrite:conflicts` to ensure that this module isn't conflicting with other modules you've installed.
 
