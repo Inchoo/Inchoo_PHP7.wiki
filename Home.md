@@ -7,7 +7,3 @@ Any support is the good will of community. That said, feel free to be an active 
 ## Notes:
 
 [[.htaccess & mod_php|.htaccess-and-mod_php]]
-
-[[Totals calculation|TotalsCalculation]]
-
-[[Ensuring the extension is properly installed|ProperInstallation]]
