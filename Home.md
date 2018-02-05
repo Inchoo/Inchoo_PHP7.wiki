@@ -6,14 +6,8 @@ Any support is the good will of community. That said, feel free to be an active 
 
 ## Notes:
 
-[[PHP 7 & mod_php|ModPhp]]
-
-[[&new in /lib|NewInLib]]
-
-[[Memcache|Memcache]]
+[[.htaccess & mod_php|.htaccess-and-mod_php]]
 
 [[Totals calculation|TotalsCalculation]]
-
-[[Packager downloader compatibility|PackagerDownloader]]
 
 [[Ensuring the extension is properly installed|ProperInstallation]]
