@@ -1,1 +1,0 @@
-@Blackskyliner said: I just wanted to note that if there is no mcrypt extension installed and you use the mcrypt polyfill you will need to patch app/code/core/Mage/Install/etc/install.xml and remove mcrypt from the checked extensions. otherwise you won't get past the language configuration. It will then, if the polyfill is installed, install w/o problems.
