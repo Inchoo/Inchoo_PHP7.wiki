@@ -4,6 +4,3 @@ This is a collection of knowledge about running M1 on PHP7 that we gathered, and
 
 Any support is the good will of community. That said, feel free to be an active part of the community.
 
-## Notes:
-
-[[.htaccess & mod_php|.htaccess-and-mod_php]]
